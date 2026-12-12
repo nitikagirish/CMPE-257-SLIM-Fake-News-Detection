@@ -8,7 +8,6 @@ The project investigates whether fake news can be detected using limited informa
 
 - Data preprocessing and quality checks
 - XLNet full-text baseline model
-- Keyword-based SLIM model
 - Sequence-based SLIM model
 - Metadata-based SLIM model
 - Model evaluation using accuracy, macro-F1, and AUC
@@ -24,10 +23,6 @@ The project investigates whether fake news can be detected using limited informa
 ## Datasets
 
 The datasets are loaded directly from the authors' public repository during notebook execution.
-
-## Main File
-
-- `CMPE_257_Project.ipynb`
 
 ## Implemented Approaches
 
